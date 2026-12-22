@@ -1,0 +1,14 @@
+name: Zrzut
+version: '1.0'
+main: ZrzutPlugin
+api-version: '1.21'
+
+commands:
+  bzrzut:
+    description: Tworzy zrzut zaopatrzenia
+    usage: /bzrzut <1-60>
+    permission: zrzut.admin
+
+permissions:
+  zrzut.admin:
+    default: op
